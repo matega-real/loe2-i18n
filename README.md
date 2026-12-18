@@ -10,4 +10,4 @@ I acknowledge that the documentation may be somewhat confusing. I keep it more a
 ## Releases
 
 - [Spanish](releases/spanish/README.txt) (patch files)
-- [German](releases/german/README.md) (translation text, build from your own game files)
+- [German](https://github.com/matega-real/loe2-i18n/blob/german/releases/german/README.md) (translation text, build from your own game files)
