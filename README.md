@@ -1,6 +1,6 @@
-# Lone Echo 2 Internacionalization Project
+# Lone Echo 2 Internationalization Project
 
-The official documentation of this project is in spanish. An AI generated version in english is also maintanined:
+The official documentation of this project is in spanish. An AI generated version in english is also maintained:
 
 - [Spanish](doc/es/README.md)
 - [English](doc/en/README.md)
